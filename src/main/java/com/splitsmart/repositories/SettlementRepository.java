@@ -11,4 +11,7 @@ public interface SettlementRepository extends JpaRepository<Settlement, Long> {
     List<Settlement> findByExpenseId(Long expenseId);
     List<Settlement> findByPayerId(Long payerId);
     List<Settlement> findByRecipientId(Long recipientId);
+    List<Settlement> findByGroupId(Long groupId);
+    void deleteByGroupId(Long groupId);
+    void deleteByExpenseId(Long expenseId);
 }
